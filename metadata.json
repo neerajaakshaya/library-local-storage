@@ -1,0 +1,6 @@
+{
+  "name": "ShelfSpace India",
+  "description": "Multilingual Indian and academic digital library portal for students with catalogue discovery, wishlist tracking, borrowing ledger, and saved preferences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
